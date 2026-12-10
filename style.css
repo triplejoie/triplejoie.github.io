@@ -9,6 +9,14 @@
   text-align: justify;
 }
 
+.marqueeDiv {
+  max-width: 500px;
+  max-height: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+}
+
 .darkDiv {
   max-width:500px;
   margin: auto;
