@@ -11,7 +11,7 @@
 
 .marqueeDiv {
   max-width: 500px;
-  height: 200px;
+  max-height: 700px;
   overflow: hidden;
   margin-left: auto;
   margin-right: auto;
