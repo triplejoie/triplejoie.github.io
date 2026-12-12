@@ -44,21 +44,16 @@
     top: -20px;
     left:  random(0%, 95%);
     animation: random(1s, 10s) linear 0s infinite running credit;
-    animation-delay: 2s;
-    
-
-   
+    animation-delay: 2s;    
 
 }
-
-
 
 @keyframes credit {
   from {
     transform: translateY(0px);
   }
   to {
-    transform:  translateY(520px);
+    transform:  translateY(90%);
   }
 }
 
