@@ -42,7 +42,7 @@
 .credit {
     position: absolute;
     top: -20px;
-    left:  random(5%, 95%);
+    left:  random(0%, 95%);
     animation: random(1s, 10s) linear 0s infinite running credit;
     animation-delay: 2s;
     
