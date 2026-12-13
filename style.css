@@ -22,12 +22,12 @@
 
 .marqueeFrame {
   position: absolute;
-  width: auto;
-  height: 500px;
+  top: 0px;
+  width: 100%;
+  height: 95%;
   overflow: hidden;
-  margin-left: auto;
-  margin-right: auto;
-  text-align: justify;
+  text-align: center;
+
 
 }
 
@@ -36,14 +36,14 @@
   margin: auto;
   border: 1px solid;
   background-color: #222034;
-  opacity: 1
+  opacity: 1;
 }
 
 .credit {
     position: absolute;
-    top: -20px;
+    top: -500px;
     left:  random(0%, 95%);
-    animation: random(1s, 10s) linear 0s infinite running credit;
+    animation: random(1s, 15s) linear 0s infinite running credit;
     animation-delay: 2s;    
 
 }
@@ -53,7 +53,7 @@
     transform: translateY(0px);
   }
   to {
-    transform:  translateY(1000px);
+    transform:  translateY(1500px);
   }
 }
 
@@ -80,5 +80,3 @@ body {
   a:visited {color: #cbdbfc}
   a:hover {color: coral}
   a:active {color: red}
-
-
