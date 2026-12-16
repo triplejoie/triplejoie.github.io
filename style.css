@@ -31,6 +31,16 @@
 
 }
 
+.menuBar {
+  position: absolute;
+  top: 0px;
+  width: 100%;
+  height: auto;
+  text-align: center;
+
+
+}
+
 .darkDiv {
   max-width:500px;
   margin: auto;
