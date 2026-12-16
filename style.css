@@ -75,6 +75,10 @@ body {
 
 }
 
+:where(h4) {
+  text-align: center
+}
+
   
   a:link {color: #cbdbfc}
   a:visited {color: #cbdbfc}
