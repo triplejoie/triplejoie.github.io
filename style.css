@@ -54,7 +54,7 @@
     top: -500px;
     left:  random(0%, 90%);
     animation: random(2s, 25s) linear 0s infinite running credit;
-    animation-delay: 2s;    
+    animation-delay: 1s;    
 
 }
 
@@ -63,7 +63,7 @@
     transform: translateY(0px);
   }
   to {
-    transform:  translateY(1500px);
+    transform:  translateY(2000px);
   }
 }
 
