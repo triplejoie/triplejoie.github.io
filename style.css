@@ -9,6 +9,13 @@
   text-align: justify;
 }
 
+.transDivCenter {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
 .marqueeDiv {
   position: relative;
   width: 700px;
